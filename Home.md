@@ -1,0 +1,2 @@
+IReadOnlyFilePath
+Split out non-primitives
